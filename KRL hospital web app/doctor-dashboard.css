@@ -1,0 +1,153 @@
+/* Doctor Dashboard Theme - Green & White */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #f4fdf6;
+  color: #333;
+}
+
+.dashboard {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background-color: #1b9c6e;
+  color: white;
+  padding: 25px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+.sidebar h2 {
+  margin-bottom: 40px;
+  font-size: 24px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+}
+
+.sidebar li {
+  padding: 12px 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sidebar li:hover,
+.sidebar li.active {
+  background-color: #157d58;
+}
+
+/* Main Section */
+.main-content {
+  flex: 1;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-color: white;
+  padding: 20px 25px;
+  border-radius: 15px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  margin-bottom: 25px;
+}
+
+header h1 {
+  margin: 0;
+  color: #1b9c6e;
+}
+
+/* Layout */
+.content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+}
+
+/* Schedule Section */
+.schedule {
+  background-color: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.schedule h2 {
+  color: #1b9c6e;
+  margin-bottom: 10px;
+}
+
+.calendar {
+  border-top: 1px solid #e0e0e0;
+  padding-top: 15px;
+}
+
+/* Appointments Section */
+.appointments {
+  background-color: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.appointments h2 {
+  color: #1b9c6e;
+  margin-bottom: 15px;
+}
+
+.appointments ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.appointments li {
+  padding: 10px 12px;
+  background-color: #f4fdf6;
+  margin-bottom: 10px;
+  border-left: 4px solid #1b9c6e;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.appointments li:hover {
+  background-color: #e8f9ef;
+}
+
+/* Calendar styling */
+.calendar table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.calendar th {
+  color: #1b9c6e;
+  padding: 10px;
+}
+
+.calendar td {
+  padding: 12px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.calendar td:hover {
+  background-color: #e8f9ef;
+  cursor: pointer;
+}
+
+.calendar td.booked {
+  background-color: #1b9c6e;
+  color: white;
+}

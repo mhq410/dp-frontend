@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patient Dashboard | KRL Hospital</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <img src="images/hospital-logo.png" alt="KRL Hospital Logo" class="logo" />
+    <h1>KRL Hospital - Patient Dashboard</h1>
+  </header>
+
+  <!-- Main Section -->
+  <main class="dashboard">
+    <section class="welcome">
+      <h2>Welcome, <span id="patientName">Patient</span> 👋</h2>
+      <p>Here you can view and book appointments with our available doctors.</p>
+    </section>
+
+    <section class="doctor-list">
+      <h2>Available Doctors</h2>
+      <div id="doctorContainer" class="doctor-container"></div>
+    </section>
+  </main>
+
+  <!-- Booking Modal -->
+  <div id="bookingModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal()">&times;</span>
+      <h2>Book Appointment</h2>
+      <p id="doctorInfo"></p>
+      <label for="appointmentTime">Choose Time:</label>
+      <select id="appointmentTime"></select>
+      <button onclick="confirmBooking()">Confirm Booking</button>
+    </div>
+  </div>
+
+  <!-- ✅ Link your JavaScript file -->
+  <script src="dashboard.js"></script>
+</body>
+</html>

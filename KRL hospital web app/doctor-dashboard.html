@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doctor Dashboard</title>
+  <link rel="stylesheet" href="doctor-dashboard.css" />
+</head>
+<body>
+  <div class="dashboard">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>HospitalZone</h2>
+      <ul>
+        <li class="active">Dashboard</li>
+        <li>Patients</li>
+        <li>Appointments</li>
+        <li>Messages</li>
+        <li>Settings</li>
+      </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header>
+        <h1>Welcome, Dr. Sara Ahmed</h1>
+        <p>Cardiologist | City Hospital</p>
+      </header>
+
+      <section class="content">
+        <!-- Left: Calendar Section -->
+        <div class="schedule">
+          <h2>Your Schedule</h2>
+          <div class="calendar" id="calendar"></div>
+        </div>
+
+        <!-- Right: Appointments -->
+        <div class="appointments">
+          <h2>Today's Appointments</h2>
+          <ul id="appointmentList">
+            <li>
+              <strong>10:00 AM</strong> — Ali Khan (Chest Pain)
+            </li>
+            <li>
+              <strong>11:30 AM</strong> — Fatima Noor (Follow-up)
+            </li>
+            <li>
+              <strong>02:00 PM</strong> — Bilal Ahmed (Heart Checkup)
+            </li>
+            <li>
+              <strong>04:15 PM</strong> — Hina Malik (Consultation)
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="doctor-dashboard.js"></script>
+</body>
+</html>

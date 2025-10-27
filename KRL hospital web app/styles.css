@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #357001, #ffffff);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* 🌟 Header Section */
+.hospital-header{
+    width: 100%;
+    background: #264d00;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+}
+
+.hospital-logo{
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.hospital-name{
+    font-size: 50px;
+    font-weight: 1000;
+    color: #ffffff;
+}
+
+/* 🩺 Form Section */
+.container{
+    width: 100%;
+    max-width: 400px;
+    background: #fff;
+    padding: 30px 25px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 25px rgba(0,0,0,0.2);
+    margin-top: 40px;
+}
+
+.form-box h1{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2d3436;
+}
+
+.input-group{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.input-field input, select{
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #dcdde1;
+    outline: none;
+    font-size: 14px;
+}
+
+.input-field select{
+    color: #636e72;
+}
+
+p{
+    text-align: right;
+    font-size: 13px;
+    color: #636e72;
+}
+
+p a{
+    color: #357001;
+    text-decoration: none;
+}
+
+.btn-field{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+
+button{
+    width: 48%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background: #357001;
+    color: rgb(0, 0, 0);
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button.disable{
+    background: #b2bec3;
+    cursor: not-allowed;
+}
+
+button:hover:not(.disable){
+    background: #ffffff;
+}
+
+#nameField{
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.3s ease;
+}
